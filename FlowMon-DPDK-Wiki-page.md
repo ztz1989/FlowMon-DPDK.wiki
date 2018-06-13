@@ -2,7 +2,7 @@ Welcome to the Wiki page! This page provides a detailed description of our softw
 
 # Introduction
 
-# Novelty
+# Architecture
 
 # Performance validation
 
